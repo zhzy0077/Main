@@ -1,12 +1,12 @@
 {
-    "version": "25.3.3",
+    "version": "26.1.1",
     "description": "Official balena CLI for interacting with balenaCloud and balena API.",
     "homepage": "https://github.com/balena-io/balena-cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/balena-io/balena-cli/releases/download/v25.3.3/balena-cli-v25.3.3-windows-x64-standalone.tar.gz",
-            "hash": "45ede46ae9c6c2c66d73ecc3991a3a10472d0dbe93e918e74966d7ddb70d537e"
+            "url": "https://github.com/balena-io/balena-cli/releases/download/v26.1.1/balena-cli-v26.1.1-windows-x64-standalone.tar.gz",
+            "hash": "9ac9530577b66bb311bc7d60fe8b86f150a1f214eddfe6b126c161e1c978a313"
         }
     },
     "extract_dir": "balena",
