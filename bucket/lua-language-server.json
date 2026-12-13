@@ -1,16 +1,16 @@
 {
-    "version": "3.19.2",
+    "version": "3.19.3",
     "homepage": "https://github.com/LuaLS/lua-language-server",
     "description": "A language server written in Lua that offers Lua language support.",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/LuaLS/lua-language-server/releases/download/3.19.2/lua-language-server-3.19.2-win32-x64.zip",
-            "hash": "4a3dc851b3b31e7b75a23f645d1ba4a2137579a55f5fa4edbb17a3e2a6254044"
+            "url": "https://github.com/LuaLS/lua-language-server/releases/download/3.19.3/lua-language-server-3.19.3-win32-x64.zip",
+            "hash": "fadcdfc49a93b95610c9051d041b4d88db75bc4610bfc9b66c1765d40b998512"
         },
         "32bit": {
-            "url": "https://github.com/LuaLS/lua-language-server/releases/download/3.19.2/lua-language-server-3.19.2-win32-ia32.zip",
-            "hash": "0f6a771fdfba39cdfa9953c0cec1d920f05ee1b9f248392d27524a135e22737a"
+            "url": "https://github.com/LuaLS/lua-language-server/releases/download/3.19.3/lua-language-server-3.19.3-win32-ia32.zip",
+            "hash": "42bd0721e6829a78f3fa154d5fae08c76222c2183ba50700bf6a1a39e64d1c4b"
         }
     },
     "bin": "bin\\lua-language-server.exe",
