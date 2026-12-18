@@ -1,31 +1,31 @@
 {
-    "version": "0.178.0",
+    "version": "0.179.0",
     "description": "OpenAI's Codex AI coding assistant",
     "homepage": "https://github.com/openai/codex",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-x86_64-pc-windows-msvc.exe#/codex.exe",
-                "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-command-runner-x86_64-pc-windows-msvc.exe#/codex-command-runner.exe",
-                "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-windows-sandbox-setup-x86_64-pc-windows-msvc.exe#/codex-windows-sandbox-setup.exe"
+                "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-x86_64-pc-windows-msvc.exe#/codex.exe",
+                "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-command-runner-x86_64-pc-windows-msvc.exe#/codex-command-runner.exe",
+                "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-windows-sandbox-setup-x86_64-pc-windows-msvc.exe#/codex-windows-sandbox-setup.exe"
             ],
             "hash": [
-                "6eec5fe53d543a96e588e4c21810824b31154770dea9dac1ad2c1d9c8a177c42",
-                "6737be4d7789155ae6dd896710558a5e64c58c7fafd899c88a40fcaa299f5045",
-                "d422c370bdf0a7d61a33f0c9c4285a1ec5878b41fd8baa3dd34c8fbae1b2bd2e"
+                "a6820f2e507da17ca63f7d27b0ab1dae8481895f99f8f3192924c6c0fddd2213",
+                "3ad337c73777210c366cb95898b62e95bcc131fb37025088b1780d9ec71f6eb4",
+                "234e98f05228836f1702e1fa0046f1a30d5222ad20ebda6f76b3ed76d18b5040"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-aarch64-pc-windows-msvc.exe#/codex.exe",
-                "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-command-runner-aarch64-pc-windows-msvc.exe#/codex-command-runner.exe",
-                "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-windows-sandbox-setup-aarch64-pc-windows-msvc.exe#/codex-windows-sandbox-setup.exe"
+                "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-aarch64-pc-windows-msvc.exe#/codex.exe",
+                "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-command-runner-aarch64-pc-windows-msvc.exe#/codex-command-runner.exe",
+                "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-windows-sandbox-setup-aarch64-pc-windows-msvc.exe#/codex-windows-sandbox-setup.exe"
             ],
             "hash": [
-                "e24b00bd63472fbe8fca688d9ebced45d3d08716631d16164e7b5b5413927f37",
-                "1d719ae98695f63c01ba74aa8472e1cd53db815f9c7a40d8e28b18fc4b493639",
-                "a18a5a33548c1ad57f4985e816b7a8b996ed00f7fbe047ca69450544b67a0eee"
+                "324271badd93dfeec8e27adf65f393e9d8a9b8def4bc6ffacfae9635f81dc10c",
+                "748360334e0900144acbf61edf4e0ec8fd5a6bbb0a2a74913b739c5c86004a17",
+                "dc3199e7f3880c52a5da849da428892b9a97c6c64b014ab19d36866608c72c5c"
             ]
         }
     },
